@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "US Aviation Weather Center public data API",
   "source_url": "https://aviationweather.gov/api/data",
-  "retrieved_utc": "2026-12-17T02:46:31.466601Z",
+  "retrieved_utc": "2026-12-17T09:39:42.461975Z",
   "station_groups": {
     "kirishima": [
       "RJFK",
@@ -23,20 +23,51 @@
   },
   "metars": [
     {
+      "icaoId": "RJTT",
+      "receiptTime": "2026-12-17T09:38:37.676Z",
+      "obsTime": 1797499800,
+      "reportTime": "2026-12-17T09:30:00.000Z",
+      "temp": 9,
+      "dewp": 7,
+      "wdir": "VRB",
+      "wspd": 2,
+      "visib": "6+",
+      "altim": 1011,
+      "qcField": 16,
+      "metarType": "METAR",
+      "rawOb": "METAR RJTT 170930Z VRB02KT 9999 FEW010 BKN017 09/07 Q1011 NOSIG",
+      "lat": 35.553,
+      "lon": 139.781,
+      "elev": 5,
+      "name": "Tokyo/Haneda Intl, 13, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 1000
+        },
+        {
+          "cover": "BKN",
+          "base": 1700
+        }
+      ],
+      "fltCat": "MVFR"
+    },
+    {
       "icaoId": "RJAA",
-      "receiptTime": "2026-12-17T02:40:06.344Z",
-      "obsTime": 1797474600,
-      "reportTime": "2026-12-17T02:30:00.000Z",
+      "receiptTime": "2026-12-17T09:38:37.535Z",
+      "obsTime": 1797499800,
+      "reportTime": "2026-12-17T09:30:00.000Z",
       "temp": 7,
       "dewp": 6,
-      "wdir": 330,
-      "wspd": 10,
-      "visib": 1.24,
-      "altim": 1016,
+      "wdir": 280,
+      "wspd": 4,
+      "visib": 2.17,
+      "altim": 1011,
       "qcField": 0,
-      "wxString": "-RA BR",
+      "wxString": "BR",
       "metarType": "METAR",
-      "rawOb": "METAR RJAA 170230Z 33010KT 2000 R34L/P2000N R34R/2000N -RA BR FEW002 BKN003 BKN004 07/06 Q1016 TEMPO RA BR",
+      "rawOb": "METAR RJAA 170930Z 28004KT 230V310 3500 BR SCT003 BKN015 07/06 Q1011 TEMPO FEW003 BKN005",
       "lat": 35.765,
       "lon": 140.386,
       "elev": 36,
@@ -44,177 +75,120 @@
       "cover": "BKN",
       "clouds": [
         {
-          "cover": "FEW",
-          "base": 200
+          "cover": "SCT",
+          "base": 300
         },
+        {
+          "cover": "BKN",
+          "base": 1500
+        }
+      ],
+      "fltCat": "IFR"
+    },
+    {
+      "icaoId": "RJNS",
+      "receiptTime": "2026-12-17T09:07:30.912Z",
+      "obsTime": 1797498000,
+      "reportTime": "2026-12-17T09:00:00.000Z",
+      "temp": 13,
+      "dewp": 12,
+      "wdir": 240,
+      "wspd": 14,
+      "visib": "6+",
+      "altim": 1012,
+      "qcField": 0,
+      "metarType": "METAR",
+      "rawOb": "METAR RJNS 170900Z 24014KT 9999 FEW000 BKN100 BKN/// 13/12 Q1012",
+      "lat": 34.796,
+      "lon": 138.189,
+      "elev": 133,
+      "name": "Shizouka Arpt, 22, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 10000
+        }
+      ],
+      "fltCat": "VFR"
+    },
+    {
+      "icaoId": "RJFK",
+      "receiptTime": "2026-12-17T09:07:30.899Z",
+      "obsTime": 1797498000,
+      "reportTime": "2026-12-17T09:00:00.000Z",
+      "temp": 11,
+      "dewp": 9,
+      "wdir": 340,
+      "wspd": 9,
+      "visib": "6+",
+      "altim": 1021,
+      "qcField": 0,
+      "metarType": "METAR",
+      "rawOb": "METAR RJFK 170900Z 34009KT 9999 FEW015 SCT180 BKN/// 11/09 Q1021",
+      "lat": 31.803,
+      "lon": 130.719,
+      "elev": 271,
+      "name": "Kagoshima Arpt, 46, JP",
+      "cover": "SCT",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 1500
+        },
+        {
+          "cover": "SCT",
+          "base": 18000
+        }
+      ],
+      "fltCat": "VFR"
+    },
+    {
+      "icaoId": "RJAA",
+      "receiptTime": "2026-12-17T09:07:31.119Z",
+      "obsTime": 1797498000,
+      "reportTime": "2026-12-17T09:00:00.000Z",
+      "temp": 7,
+      "dewp": 6,
+      "wdir": 260,
+      "wspd": 3,
+      "visib": 1.86,
+      "altim": 1011,
+      "qcField": 0,
+      "wxString": "BR",
+      "metarType": "METAR",
+      "rawOb": "METAR RJAA 170900Z 26003KT 3000 BR BKN003 BKN015 07/06 Q1011 BECMG 4000 BR",
+      "lat": 35.765,
+      "lon": 140.386,
+      "elev": 36,
+      "name": "Narita Intl, 12, JP",
+      "cover": "BKN",
+      "clouds": [
         {
           "cover": "BKN",
           "base": 300
         },
         {
           "cover": "BKN",
-          "base": 400
+          "base": 1500
         }
       ],
       "fltCat": "LIFR"
     },
     {
-      "icaoId": "RJTT",
-      "receiptTime": "2026-12-17T02:40:06.367Z",
-      "obsTime": 1797474600,
-      "reportTime": "2026-12-17T02:30:00.000Z",
-      "temp": 7,
-      "dewp": 6,
-      "wdir": 340,
-      "wspd": 10,
-      "visib": 2.11,
-      "altim": 1017,
-      "qcField": 0,
-      "wxString": "RA BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJTT 170230Z 34010KT 3400 RA BR FEW004 SCT005 BKN008 07/06 Q1017 TEMPO 3000 RA BR FEW003 BKN005",
-      "lat": 35.553,
-      "lon": 139.781,
-      "elev": 5,
-      "name": "Tokyo/Haneda Intl, 13, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 400
-        },
-        {
-          "cover": "SCT",
-          "base": 500
-        },
-        {
-          "cover": "BKN",
-          "base": 800
-        }
-      ],
-      "fltCat": "IFR"
-    },
-    {
-      "icaoId": "RJFK",
-      "receiptTime": "2026-12-17T02:05:54.799Z",
-      "obsTime": 1797472800,
-      "reportTime": "2026-12-17T02:00:00.000Z",
-      "temp": 14,
-      "dewp": 13,
-      "wdir": 270,
-      "wspd": 8,
-      "visib": "6+",
-      "altim": 1021,
-      "qcField": 0,
-      "wxString": "-SHRA BCFG",
-      "metarType": "METAR",
-      "rawOb": "METAR RJFK 170200Z 27008KT 9999 -SHRA BCFG FEW005 BKN015 BKN035 14/13 Q1021",
-      "lat": 31.803,
-      "lon": 130.719,
-      "elev": 271,
-      "name": "Kagoshima Arpt, 46, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 500
-        },
-        {
-          "cover": "BKN",
-          "base": 1500
-        },
-        {
-          "cover": "BKN",
-          "base": 3500
-        }
-      ],
-      "fltCat": "MVFR"
-    },
-    {
-      "icaoId": "RJFM",
-      "receiptTime": "2026-12-17T02:05:54.843Z",
-      "obsTime": 1797472800,
-      "reportTime": "2026-12-17T02:00:00.000Z",
-      "temp": 17,
-      "dewp": 13,
-      "wdir": 250,
-      "wspd": 11,
-      "visib": "6+",
-      "altim": 1018,
-      "qcField": 0,
-      "metarType": "METAR",
-      "rawOb": "METAR RJFM 170200Z 25011KT 9999 FEW020 BKN130 BKN140 17/13 Q1018",
-      "lat": 31.877,
-      "lon": 131.449,
-      "elev": 10,
-      "name": "Miyazaki Arpt, 45, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 2000
-        },
-        {
-          "cover": "BKN",
-          "base": 13000
-        },
-        {
-          "cover": "BKN",
-          "base": 14000
-        }
-      ],
-      "fltCat": "VFR"
-    },
-    {
-      "icaoId": "RJTT",
-      "receiptTime": "2026-12-17T02:07:13.790Z",
-      "obsTime": 1797472800,
-      "reportTime": "2026-12-17T02:00:00.000Z",
-      "temp": 7,
-      "dewp": 6,
-      "wdir": 330,
-      "wspd": 12,
-      "visib": 1.86,
-      "altim": 1018,
-      "qcField": 0,
-      "wxString": "-RA BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJTT 170200Z 33012KT 3000 -RA BR FEW004 SCT005 BKN007 07/06 Q1018 TEMPO RA BR FEW003 BKN005",
-      "lat": 35.553,
-      "lon": 139.781,
-      "elev": 5,
-      "name": "Tokyo/Haneda Intl, 13, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 400
-        },
-        {
-          "cover": "SCT",
-          "base": 500
-        },
-        {
-          "cover": "BKN",
-          "base": 700
-        }
-      ],
-      "fltCat": "IFR"
-    },
-    {
       "icaoId": "RJFG",
-      "receiptTime": "2026-12-17T02:05:54.768Z",
-      "obsTime": 1797472800,
-      "reportTime": "2026-12-17T02:00:00.000Z",
-      "temp": 17,
-      "dewp": 14,
-      "wdir": 290,
-      "wspd": 24,
+      "receiptTime": "2026-12-17T09:05:37.207Z",
+      "obsTime": 1797498000,
+      "reportTime": "2026-12-17T09:00:00.000Z",
+      "temp": 15,
+      "dewp": 12,
+      "wdir": 300,
+      "wspd": 17,
       "visib": "6+",
       "altim": 1021,
       "qcField": 0,
       "metarType": "METAR",
-      "rawOb": "METAR RJFG 170200Z 29024KT 9999 FEW015 SCT020 BKN025 17/14 Q1021",
+      "rawOb": "METAR RJFG 170900Z 30017KT 9999 FEW015 SCT020 BKN025 15/12 Q1021",
       "lat": 30.605,
       "lon": 130.992,
       "elev": 234,
@@ -237,390 +211,46 @@
       "fltCat": "MVFR"
     },
     {
-      "icaoId": "RJNS",
-      "receiptTime": "2026-12-17T02:05:55.315Z",
-      "obsTime": 1797472800,
-      "reportTime": "2026-12-17T02:00:00.000Z",
-      "temp": 11,
-      "dewp": 10,
-      "wdir": 50,
-      "wspd": 3,
-      "visib": 3.11,
-      "altim": 1015,
-      "qcField": 0,
-      "wxString": "-RA PRFG BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJNS 170200Z 05003KT 320V100 5000 R30/P2000N -RA PRFG BR FEW000 SCT013 BKN015 11/10 Q1015",
-      "lat": 34.796,
-      "lon": 138.189,
-      "elev": 133,
-      "name": "Shizouka Arpt, 22, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "SCT",
-          "base": 1300
-        },
-        {
-          "cover": "BKN",
-          "base": 1500
-        }
-      ],
-      "fltCat": "MVFR"
-    },
-    {
-      "icaoId": "RJAA",
-      "receiptTime": "2026-12-17T02:07:13.769Z",
-      "obsTime": 1797472800,
-      "reportTime": "2026-12-17T02:00:00.000Z",
-      "temp": 7,
-      "dewp": 6,
-      "wdir": 330,
-      "wspd": 8,
-      "visib": 2.17,
-      "altim": 1017,
-      "qcField": 0,
-      "wxString": "-RA BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJAA 170200Z 33008KT 3500 -RA BR SCT003 BKN004 07/06 Q1017 TEMPO 3000 RA BR",
-      "lat": 35.765,
-      "lon": 140.386,
-      "elev": 36,
-      "name": "Narita Intl, 12, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "SCT",
-          "base": 300
-        },
-        {
-          "cover": "BKN",
-          "base": 400
-        }
-      ],
-      "fltCat": "LIFR"
-    },
-    {
-      "icaoId": "RJTT",
-      "receiptTime": "2026-12-17T01:38:05.218Z",
-      "obsTime": 1797471000,
-      "reportTime": "2026-12-17T01:30:00.000Z",
-      "temp": 7,
-      "dewp": 6,
-      "wdir": 340,
-      "wspd": 9,
-      "visib": 1.86,
-      "altim": 1018,
-      "qcField": 0,
-      "wxString": "RA BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJTT 170130Z 34009KT 3000 R34L/P2000N R22/P2000N R34R/P2000N R05/2000N RA BR SCT005 BKN008 07/06 Q1018 TEMPO FEW003 BKN005",
-      "lat": 35.553,
-      "lon": 139.781,
-      "elev": 5,
-      "name": "Tokyo/Haneda Intl, 13, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "SCT",
-          "base": 500
-        },
-        {
-          "cover": "BKN",
-          "base": 800
-        }
-      ],
-      "fltCat": "IFR"
-    },
-    {
-      "icaoId": "RJAA",
-      "receiptTime": "2026-12-17T01:38:05.198Z",
-      "obsTime": 1797471000,
-      "reportTime": "2026-12-17T01:30:00.000Z",
-      "temp": 7,
-      "dewp": 6,
-      "wdir": 350,
-      "wspd": 9,
-      "visib": 2.17,
-      "altim": 1018,
-      "qcField": 0,
-      "wxString": "-RA BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJAA 170130Z 35009KT 3500 -RA BR FEW003 BKN004 BKN005 07/06 Q1018 TEMPO FM0200 3000 RA BR",
-      "lat": 35.765,
-      "lon": 140.386,
-      "elev": 36,
-      "name": "Narita Intl, 12, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 300
-        },
-        {
-          "cover": "BKN",
-          "base": 400
-        },
-        {
-          "cover": "BKN",
-          "base": 500
-        }
-      ],
-      "fltCat": "LIFR"
-    },
-    {
-      "icaoId": "RJAA",
-      "receiptTime": "2026-12-17T01:07:40.238Z",
-      "obsTime": 1797469200,
-      "reportTime": "2026-12-17T01:00:00.000Z",
-      "temp": 6,
-      "dewp": 6,
-      "wdir": 340,
-      "wspd": 10,
-      "visib": 1.55,
-      "altim": 1019,
-      "qcField": 0,
-      "wxString": "-RA BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJAA 170100Z 34010KT 2500 -RA BR SCT003 BKN004 BKN005 06/06 Q1019 TEMPO FM0130 RA BR",
-      "lat": 35.765,
-      "lon": 140.386,
-      "elev": 36,
-      "name": "Narita Intl, 12, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "SCT",
-          "base": 300
-        },
-        {
-          "cover": "BKN",
-          "base": 400
-        },
-        {
-          "cover": "BKN",
-          "base": 500
-        }
-      ],
-      "fltCat": "LIFR"
-    },
-    {
-      "icaoId": "RJTT",
-      "receiptTime": "2026-12-17T01:07:40.266Z",
-      "obsTime": 1797469200,
-      "reportTime": "2026-12-17T01:00:00.000Z",
-      "temp": 7,
-      "dewp": 6,
-      "wdir": 340,
-      "wspd": 8,
-      "visib": 2.49,
-      "altim": 1019,
-      "qcField": 0,
-      "wxString": "-RA BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJTT 170100Z 34008KT 4000 -RA BR FEW006 SCT008 BKN014 07/06 Q1019 TEMPO 3000 RA BR FEW006 BKN008 BKN013",
-      "lat": 35.553,
-      "lon": 139.781,
-      "elev": 5,
-      "name": "Tokyo/Haneda Intl, 13, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 600
-        },
-        {
-          "cover": "SCT",
-          "base": 800
-        },
-        {
-          "cover": "BKN",
-          "base": 1400
-        }
-      ],
-      "fltCat": "IFR"
-    },
-    {
-      "icaoId": "RJNS",
-      "receiptTime": "2026-12-17T01:05:46.230Z",
-      "obsTime": 1797469200,
-      "reportTime": "2026-12-17T01:00:00.000Z",
-      "temp": 10,
-      "dewp": 10,
-      "wdir": 20,
-      "wspd": 4,
-      "visib": 4.97,
-      "altim": 1017,
-      "qcField": 0,
-      "wxString": "-RA",
-      "metarType": "METAR",
-      "rawOb": "METAR RJNS 170100Z 02004KT 300V090 8000 -RA FEW000 SCT012 BKN013 10/10 Q1017",
-      "lat": 34.796,
-      "lon": 138.189,
-      "elev": 133,
-      "name": "Shizouka Arpt, 22, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "SCT",
-          "base": 1200
-        },
-        {
-          "cover": "BKN",
-          "base": 1300
-        }
-      ],
-      "fltCat": "MVFR"
-    },
-    {
-      "icaoId": "RJFK",
-      "receiptTime": "2026-12-17T01:05:45.752Z",
-      "obsTime": 1797469200,
-      "reportTime": "2026-12-17T01:00:00.000Z",
-      "temp": 14,
-      "dewp": 13,
-      "wdir": 280,
-      "wspd": 8,
-      "visib": "6+",
-      "altim": 1021,
-      "qcField": 0,
-      "wxString": "-SHRA BCFG",
-      "metarType": "METAR",
-      "rawOb": "METAR RJFK 170100Z 28008KT 9999 -SHRA BCFG FEW002 BKN017 BKN050 14/13 Q1021",
-      "lat": 31.803,
-      "lon": 130.719,
-      "elev": 271,
-      "name": "Kagoshima Arpt, 46, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 200
-        },
-        {
-          "cover": "BKN",
-          "base": 1700
-        },
-        {
-          "cover": "BKN",
-          "base": 5000
-        }
-      ],
-      "fltCat": "MVFR"
-    },
-    {
       "icaoId": "RJFM",
-      "receiptTime": "2026-12-17T01:05:45.788Z",
-      "obsTime": 1797469200,
-      "reportTime": "2026-12-17T01:00:00.000Z",
-      "temp": 17,
-      "dewp": 13,
-      "wdir": 260,
-      "wspd": 16,
-      "visib": "6+",
-      "altim": 1018,
-      "qcField": 0,
-      "metarType": "METAR",
-      "rawOb": "METAR RJFM 170100Z 26016KT 9999 FEW015 SCT120 BKN140 17/13 Q1018",
-      "lat": 31.877,
-      "lon": 131.449,
-      "elev": 10,
-      "name": "Miyazaki Arpt, 45, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 1500
-        },
-        {
-          "cover": "SCT",
-          "base": 12000
-        },
-        {
-          "cover": "BKN",
-          "base": 14000
-        }
-      ],
-      "fltCat": "VFR"
-    },
-    {
-      "icaoId": "RJFG",
-      "receiptTime": "2026-12-17T01:06:06.839Z",
-      "obsTime": 1797469200,
-      "reportTime": "2026-12-17T01:00:00.000Z",
-      "temp": 17,
-      "dewp": 14,
-      "wdir": 290,
-      "wspd": 22,
+      "receiptTime": "2026-12-17T09:06:51.635Z",
+      "obsTime": 1797498000,
+      "reportTime": "2026-12-17T09:00:00.000Z",
+      "temp": 15,
+      "dewp": 9,
+      "wdir": 280,
+      "wspd": 13,
       "visib": "6+",
       "altim": 1020,
       "qcField": 0,
       "metarType": "METAR",
-      "rawOb": "METAR RJFG 170100Z 29022KT 9999 FEW015 SCT020 BKN/// 17/14 Q1020",
-      "lat": 30.605,
-      "lon": 130.992,
-      "elev": 234,
-      "name": "Tanegashima Arpt, 46, JP",
-      "cover": "SCT",
+      "rawOb": "METAR RJFM 170900Z 28013KT 9999 FEW020 BKN/// 15/09 Q1020",
+      "lat": 31.877,
+      "lon": 131.449,
+      "elev": 10,
+      "name": "Miyazaki Arpt, 45, JP",
+      "cover": "FEW",
       "clouds": [
         {
           "cover": "FEW",
-          "base": 1500
-        },
-        {
-          "cover": "SCT",
           "base": 2000
         }
       ],
       "fltCat": "VFR"
     },
     {
-      "icaoId": "RJAA",
-      "receiptTime": "2026-12-17T00:38:16.561Z",
-      "obsTime": 1797467400,
-      "reportTime": "2026-12-17T00:30:00.000Z",
-      "temp": 6,
-      "dewp": 6,
-      "wdir": 330,
-      "wspd": 10,
-      "visib": 1.86,
-      "altim": 1019,
-      "qcField": 0,
-      "wxString": "-RA BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJAA 170030Z 33010KT 3000 -RA BR SCT006 BKN011 06/06 Q1019 TEMPO SHRA BR FEW003 BKN005",
-      "lat": 35.765,
-      "lon": 140.386,
-      "elev": 36,
-      "name": "Narita Intl, 12, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "SCT",
-          "base": 600
-        },
-        {
-          "cover": "BKN",
-          "base": 1100
-        }
-      ],
-      "fltCat": "IFR"
-    },
-    {
       "icaoId": "RJTT",
-      "receiptTime": "2026-12-17T00:38:16.579Z",
-      "obsTime": 1797467400,
-      "reportTime": "2026-12-17T00:30:00.000Z",
-      "temp": 7,
-      "dewp": 6,
-      "wdir": 340,
-      "wspd": 11,
-      "visib": 1.86,
-      "altim": 1019,
-      "qcField": 0,
-      "wxString": "-RA BR",
+      "receiptTime": "2026-12-17T09:05:37.105Z",
+      "obsTime": 1797498000,
+      "reportTime": "2026-12-17T09:00:00.000Z",
+      "temp": 9,
+      "dewp": 7,
+      "wdir": 140,
+      "wspd": 3,
+      "visib": "6+",
+      "altim": 1011,
+      "qcField": 16,
       "metarType": "METAR",
-      "rawOb": "METAR RJTT 170030Z 34011KT 3000 -RA BR FEW004 SCT006 BKN015 07/06 Q1019 TEMPO RA BR FEW004 BKN008 BKN013",
+      "rawOb": "METAR RJTT 170900Z 14003KT 110V280 9999 FEW010 BKN020 09/07 Q1011 NOSIG",
       "lat": 35.553,
       "lon": 139.781,
       "elev": 5,
@@ -629,200 +259,30 @@
       "clouds": [
         {
           "cover": "FEW",
-          "base": 400
-        },
-        {
-          "cover": "SCT",
-          "base": 600
-        },
-        {
-          "cover": "BKN",
-          "base": 1500
-        }
-      ],
-      "fltCat": "IFR"
-    },
-    {
-      "icaoId": "RJTT",
-      "receiptTime": "2026-12-17T00:07:18.206Z",
-      "obsTime": 1797465600,
-      "reportTime": "2026-12-17T00:00:00.000Z",
-      "temp": 7,
-      "dewp": 6,
-      "wdir": 320,
-      "wspd": 10,
-      "visib": 1.86,
-      "altim": 1020,
-      "qcField": 0,
-      "wxString": "-RA BR",
-      "metarType": "METAR",
-      "rawOb": "METAR RJTT 170000Z 32010KT 3000 -RA BR FEW004 BKN006 BKN015 07/06 Q1020 TEMPO RA BR FEW003 BKN005 BKN013",
-      "lat": 35.553,
-      "lon": 139.781,
-      "elev": 5,
-      "name": "Tokyo/Haneda Intl, 13, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 400
-        },
-        {
-          "cover": "BKN",
-          "base": 600
-        },
-        {
-          "cover": "BKN",
-          "base": 1500
-        }
-      ],
-      "fltCat": "IFR"
-    },
-    {
-      "icaoId": "RJFM",
-      "receiptTime": "2026-12-17T00:05:53.475Z",
-      "obsTime": 1797465600,
-      "reportTime": "2026-12-17T00:00:00.000Z",
-      "temp": 17,
-      "dewp": 13,
-      "wdir": 260,
-      "wspd": 14,
-      "visib": "6+",
-      "altim": 1018,
-      "qcField": 0,
-      "metarType": "METAR",
-      "rawOb": "METAR RJFM 170000Z 26014KT 9999 FEW015 SCT130 BKN150 17/13 Q1018",
-      "lat": 31.877,
-      "lon": 131.449,
-      "elev": 10,
-      "name": "Miyazaki Arpt, 45, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 1500
-        },
-        {
-          "cover": "SCT",
-          "base": 13000
-        },
-        {
-          "cover": "BKN",
-          "base": 15000
-        }
-      ],
-      "fltCat": "VFR"
-    },
-    {
-      "icaoId": "RJFK",
-      "receiptTime": "2026-12-17T00:05:53.432Z",
-      "obsTime": 1797465600,
-      "reportTime": "2026-12-17T00:00:00.000Z",
-      "temp": 14,
-      "dewp": 13,
-      "wdir": 280,
-      "wspd": 5,
-      "visib": "6+",
-      "altim": 1021,
-      "qcField": 0,
-      "wxString": "-SHRA BCFG",
-      "metarType": "METAR",
-      "rawOb": "METAR RJFK 170000Z 28005KT 9999 -SHRA BCFG FEW002 SCT010 BKN015 14/13 Q1021",
-      "lat": 31.803,
-      "lon": 130.719,
-      "elev": 271,
-      "name": "Kagoshima Arpt, 46, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 200
-        },
-        {
-          "cover": "SCT",
           "base": 1000
         },
         {
           "cover": "BKN",
-          "base": 1500
-        }
-      ],
-      "fltCat": "MVFR"
-    },
-    {
-      "icaoId": "RJFG",
-      "receiptTime": "2026-12-17T00:06:07.598Z",
-      "obsTime": 1797465600,
-      "reportTime": "2026-12-17T00:00:00.000Z",
-      "temp": 17,
-      "dewp": 14,
-      "wdir": 290,
-      "wspd": 21,
-      "visib": "6+",
-      "altim": 1020,
-      "qcField": 0,
-      "metarType": "METAR",
-      "rawOb": "METAR RJFG 170000Z 29021KT 9999 FEW015 SCT020 BKN/// 17/14 Q1020",
-      "lat": 30.605,
-      "lon": 130.992,
-      "elev": 234,
-      "name": "Tanegashima Arpt, 46, JP",
-      "cover": "SCT",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 1500
-        },
-        {
-          "cover": "SCT",
           "base": 2000
-        }
-      ],
-      "fltCat": "VFR"
-    },
-    {
-      "icaoId": "RJNS",
-      "receiptTime": "2026-12-17T00:05:53.905Z",
-      "obsTime": 1797465600,
-      "reportTime": "2026-12-17T00:00:00.000Z",
-      "temp": 9,
-      "dewp": 9,
-      "wdir": 10,
-      "wspd": 4,
-      "visib": "6+",
-      "altim": 1017,
-      "qcField": 0,
-      "wxString": "-RA",
-      "metarType": "METAR",
-      "rawOb": "METAR RJNS 170000Z 01004KT 290V070 9999 -RA FEW000 BKN013 09/09 Q1017",
-      "lat": 34.796,
-      "lon": 138.189,
-      "elev": 133,
-      "name": "Shizouka Arpt, 22, JP",
-      "cover": "BKN",
-      "clouds": [
-        {
-          "cover": "BKN",
-          "base": 1300
         }
       ],
       "fltCat": "MVFR"
     },
     {
       "icaoId": "RJAA",
-      "receiptTime": "2026-12-17T00:07:18.155Z",
-      "obsTime": 1797465600,
-      "reportTime": "2026-12-17T00:00:00.000Z",
+      "receiptTime": "2026-12-17T08:38:15.870Z",
+      "obsTime": 1797496200,
+      "reportTime": "2026-12-17T08:30:00.000Z",
       "temp": 7,
-      "dewp": 5,
-      "wdir": 330,
-      "wspd": 10,
-      "visib": 2.8,
-      "altim": 1020,
+      "dewp": 6,
+      "wdir": 280,
+      "wspd": 3,
+      "visib": 1.86,
+      "altim": 1011,
       "qcField": 0,
-      "wxString": "-RA BR",
+      "wxString": "BR",
       "metarType": "METAR",
-      "rawOb": "METAR RJAA 170000Z 33010KT 4500 -RA BR BKN013 07/05 Q1020 TEMPO 3000 -SHRA BR FEW005 BKN008",
+      "rawOb": "METAR RJAA 170830Z 28003KT 240V320 3000 BR BKN003 BKN017 07/06 Q1011 BECMG 4000 BR",
       "lat": 35.765,
       "lon": 140.386,
       "elev": 36,
@@ -831,21 +291,521 @@
       "clouds": [
         {
           "cover": "BKN",
-          "base": 1300
+          "base": 300
+        },
+        {
+          "cover": "BKN",
+          "base": 1700
         }
       ],
-      "fltCat": "IFR"
+      "fltCat": "LIFR"
+    },
+    {
+      "icaoId": "RJTT",
+      "receiptTime": "2026-12-17T08:37:54.928Z",
+      "obsTime": 1797496200,
+      "reportTime": "2026-12-17T08:30:00.000Z",
+      "temp": 9,
+      "dewp": 7,
+      "wdir": "VRB",
+      "wspd": 2,
+      "visib": "6+",
+      "altim": 1011,
+      "qcField": 16,
+      "metarType": "METAR",
+      "rawOb": "METAR RJTT 170830Z VRB02KT 9999 FEW010 BKN020 09/07 Q1011 NOSIG",
+      "lat": 35.553,
+      "lon": 139.781,
+      "elev": 5,
+      "name": "Tokyo/Haneda Intl, 13, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 1000
+        },
+        {
+          "cover": "BKN",
+          "base": 2000
+        }
+      ],
+      "fltCat": "MVFR"
+    },
+    {
+      "icaoId": "RJFK",
+      "receiptTime": "2026-12-17T08:05:47.495Z",
+      "obsTime": 1797494400,
+      "reportTime": "2026-12-17T08:00:00.000Z",
+      "temp": 12,
+      "dewp": 9,
+      "wdir": 330,
+      "wspd": 12,
+      "visib": "6+",
+      "altim": 1021,
+      "qcField": 0,
+      "metarType": "METAR",
+      "rawOb": "METAR RJFK 170800Z 33012KT 9999 FEW010 SCT015 BKN040 12/09 Q1021",
+      "lat": 31.803,
+      "lon": 130.719,
+      "elev": 271,
+      "name": "Kagoshima Arpt, 46, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 1000
+        },
+        {
+          "cover": "SCT",
+          "base": 1500
+        },
+        {
+          "cover": "BKN",
+          "base": 4000
+        }
+      ],
+      "fltCat": "VFR"
+    },
+    {
+      "icaoId": "RJNS",
+      "receiptTime": "2026-12-17T08:05:47.826Z",
+      "obsTime": 1797494400,
+      "reportTime": "2026-12-17T08:00:00.000Z",
+      "temp": 13,
+      "dewp": 13,
+      "wdir": 250,
+      "wspd": 12,
+      "visib": "6+",
+      "altim": 1012,
+      "qcField": 0,
+      "wxString": "-RA",
+      "metarType": "METAR",
+      "rawOb": "METAR RJNS 170800Z 25012KT 9999 -RA FEW000 SCT050 BKN100 13/13 Q1012",
+      "lat": 34.796,
+      "lon": 138.189,
+      "elev": 133,
+      "name": "Shizouka Arpt, 22, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 5000
+        },
+        {
+          "cover": "BKN",
+          "base": 10000
+        }
+      ],
+      "fltCat": "VFR"
+    },
+    {
+      "icaoId": "RJAA",
+      "receiptTime": "2026-12-17T08:07:54.726Z",
+      "obsTime": 1797494400,
+      "reportTime": "2026-12-17T08:00:00.000Z",
+      "temp": 7,
+      "dewp": 6,
+      "wdir": 290,
+      "wspd": 3,
+      "visib": 1.86,
+      "altim": 1011,
+      "qcField": 0,
+      "wxString": "BR",
+      "metarType": "METAR",
+      "rawOb": "METAR RJAA 170800Z 29003KT 240V320 3000 BR BKN003 BKN017 07/06 Q1011 BECMG 4000 BR",
+      "lat": 35.765,
+      "lon": 140.386,
+      "elev": 36,
+      "name": "Narita Intl, 12, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 300
+        },
+        {
+          "cover": "BKN",
+          "base": 1700
+        }
+      ],
+      "fltCat": "LIFR"
+    },
+    {
+      "icaoId": "RJFG",
+      "receiptTime": "2026-12-17T08:05:47.475Z",
+      "obsTime": 1797494400,
+      "reportTime": "2026-12-17T08:00:00.000Z",
+      "temp": 15,
+      "dewp": 12,
+      "wdir": 310,
+      "wspd": 18,
+      "visib": "6+",
+      "altim": 1020,
+      "qcField": 0,
+      "wxString": "-SHRA",
+      "metarType": "METAR",
+      "rawOb": "METAR RJFG 170800Z 31018KT 9999 -SHRA FEW015 SCT020 BKN025 15/12 Q1020",
+      "lat": 30.605,
+      "lon": 130.992,
+      "elev": 234,
+      "name": "Tanegashima Arpt, 46, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 1500
+        },
+        {
+          "cover": "SCT",
+          "base": 2000
+        },
+        {
+          "cover": "BKN",
+          "base": 2500
+        }
+      ],
+      "fltCat": "MVFR"
+    },
+    {
+      "icaoId": "RJFM",
+      "receiptTime": "2026-12-17T08:06:52.708Z",
+      "obsTime": 1797494400,
+      "reportTime": "2026-12-17T08:00:00.000Z",
+      "temp": 16,
+      "dewp": 9,
+      "wdir": 280,
+      "wspd": 10,
+      "visib": "6+",
+      "altim": 1019,
+      "qcField": 0,
+      "metarType": "METAR",
+      "rawOb": "METAR RJFM 170800Z 28010KT 9999 FEW020 SCT040 BKN/// 16/09 Q1019",
+      "lat": 31.877,
+      "lon": 131.449,
+      "elev": 10,
+      "name": "Miyazaki Arpt, 45, JP",
+      "cover": "SCT",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 2000
+        },
+        {
+          "cover": "SCT",
+          "base": 4000
+        }
+      ],
+      "fltCat": "VFR"
+    },
+    {
+      "icaoId": "RJTT",
+      "receiptTime": "2026-12-17T08:07:54.765Z",
+      "obsTime": 1797494400,
+      "reportTime": "2026-12-17T08:00:00.000Z",
+      "temp": 9,
+      "dewp": 7,
+      "wdir": "VRB",
+      "wspd": 2,
+      "visib": "6+",
+      "altim": 1012,
+      "qcField": 16,
+      "metarType": "METAR",
+      "rawOb": "METAR RJTT 170800Z VRB02KT 9999 FEW010 BKN025 BKN/// 09/07 Q1012 NOSIG",
+      "lat": 35.553,
+      "lon": 139.781,
+      "elev": 5,
+      "name": "Tokyo/Haneda Intl, 13, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 1000
+        },
+        {
+          "cover": "BKN",
+          "base": 2500
+        }
+      ],
+      "fltCat": "MVFR"
+    },
+    {
+      "icaoId": "RJAA",
+      "receiptTime": "2026-12-17T07:40:09.380Z",
+      "obsTime": 1797492600,
+      "reportTime": "2026-12-17T07:30:00.000Z",
+      "temp": 7,
+      "dewp": 6,
+      "wdir": "VRB",
+      "wspd": 2,
+      "visib": 1.86,
+      "altim": 1011,
+      "qcField": 0,
+      "wxString": "BR",
+      "metarType": "METAR",
+      "rawOb": "METAR RJAA 170730Z VRB02KT 3000 BR BKN003 BKN020 07/06 Q1011 BECMG 30005KT 4000 BR",
+      "lat": 35.765,
+      "lon": 140.386,
+      "elev": 36,
+      "name": "Narita Intl, 12, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 300
+        },
+        {
+          "cover": "BKN",
+          "base": 2000
+        }
+      ],
+      "fltCat": "LIFR"
+    },
+    {
+      "icaoId": "RJTT",
+      "receiptTime": "2026-12-17T07:40:09.408Z",
+      "obsTime": 1797492600,
+      "reportTime": "2026-12-17T07:30:00.000Z",
+      "temp": 8,
+      "dewp": 7,
+      "wdir": "VRB",
+      "wspd": 1,
+      "visib": 4.97,
+      "altim": 1012,
+      "qcField": 16,
+      "metarType": "METAR",
+      "rawOb": "METAR RJTT 170730Z VRB01KT 8000 FEW006 SCT020 BKN/// 08/07 Q1012 NOSIG",
+      "lat": 35.553,
+      "lon": 139.781,
+      "elev": 5,
+      "name": "Tokyo/Haneda Intl, 13, JP",
+      "cover": "SCT",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 600
+        },
+        {
+          "cover": "SCT",
+          "base": 2000
+        }
+      ],
+      "fltCat": "MVFR"
+    },
+    {
+      "icaoId": "RJFM",
+      "receiptTime": "2026-12-17T07:05:34.373Z",
+      "obsTime": 1797490800,
+      "reportTime": "2026-12-17T07:00:00.000Z",
+      "temp": 17,
+      "dewp": 10,
+      "wdir": 270,
+      "wspd": 19,
+      "visib": "6+",
+      "altim": 1018,
+      "qcField": 0,
+      "metarType": "METAR",
+      "rawOb": "METAR RJFM 170700Z 27019KT 9999 FEW020 SCT040 BKN190 17/10 Q1018",
+      "lat": 31.877,
+      "lon": 131.449,
+      "elev": 10,
+      "name": "Miyazaki Arpt, 45, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 2000
+        },
+        {
+          "cover": "SCT",
+          "base": 4000
+        },
+        {
+          "cover": "BKN",
+          "base": 19000
+        }
+      ],
+      "fltCat": "VFR"
+    },
+    {
+      "icaoId": "RJFK",
+      "receiptTime": "2026-12-17T07:05:34.332Z",
+      "obsTime": 1797490800,
+      "reportTime": "2026-12-17T07:00:00.000Z",
+      "temp": 12,
+      "dewp": 10,
+      "wdir": 330,
+      "wspd": 11,
+      "visib": "6+",
+      "altim": 1020,
+      "qcField": 0,
+      "wxString": "-SHRA",
+      "metarType": "METAR",
+      "rawOb": "METAR RJFK 170700Z 33011KT 9999 -SHRA FEW010 SCT015 BKN025 12/10 Q1020",
+      "lat": 31.803,
+      "lon": 130.719,
+      "elev": 271,
+      "name": "Kagoshima Arpt, 46, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 1000
+        },
+        {
+          "cover": "SCT",
+          "base": 1500
+        },
+        {
+          "cover": "BKN",
+          "base": 2500
+        }
+      ],
+      "fltCat": "MVFR"
+    },
+    {
+      "icaoId": "RJAA",
+      "receiptTime": "2026-12-17T07:05:33.059Z",
+      "obsTime": 1797490800,
+      "reportTime": "2026-12-17T07:00:00.000Z",
+      "temp": 7,
+      "dewp": 6,
+      "wdir": 300,
+      "wspd": 6,
+      "visib": 2.17,
+      "altim": 1012,
+      "qcField": 16,
+      "wxString": "BR",
+      "metarType": "METAR",
+      "rawOb": "METAR RJAA 170700Z 30006KT 260V340 3500 BR BKN003 BKN017 07/06 Q1012 NOSIG",
+      "lat": 35.765,
+      "lon": 140.386,
+      "elev": 36,
+      "name": "Narita Intl, 12, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 300
+        },
+        {
+          "cover": "BKN",
+          "base": 1700
+        }
+      ],
+      "fltCat": "LIFR"
+    },
+    {
+      "icaoId": "RJTT",
+      "receiptTime": "2026-12-17T07:07:29.831Z",
+      "obsTime": 1797490800,
+      "reportTime": "2026-12-17T07:00:00.000Z",
+      "temp": 8,
+      "dewp": 7,
+      "wdir": "VRB",
+      "wspd": 2,
+      "visib": "6+",
+      "altim": 1013,
+      "qcField": 0,
+      "metarType": "METAR",
+      "rawOb": "METAR RJTT 170700Z VRB02KT 9999 FEW006 SCT008 BKN020 08/07 Q1013 TEMPO FEW006 BKN008 BKN015",
+      "lat": 35.553,
+      "lon": 139.781,
+      "elev": 5,
+      "name": "Tokyo/Haneda Intl, 13, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 600
+        },
+        {
+          "cover": "SCT",
+          "base": 800
+        },
+        {
+          "cover": "BKN",
+          "base": 2000
+        }
+      ],
+      "fltCat": "MVFR"
+    },
+    {
+      "icaoId": "RJNS",
+      "receiptTime": "2026-12-17T07:05:34.764Z",
+      "obsTime": 1797490800,
+      "reportTime": "2026-12-17T07:00:00.000Z",
+      "temp": 13,
+      "dewp": 13,
+      "wdir": 250,
+      "wspd": 12,
+      "visib": "6+",
+      "altim": 1012,
+      "qcField": 0,
+      "wxString": "-RA",
+      "metarType": "METAR",
+      "rawOb": "METAR RJNS 170700Z 25012KT 9999 -RA FEW000 SCT050 BKN090 13/13 Q1012",
+      "lat": 34.796,
+      "lon": 138.189,
+      "elev": 133,
+      "name": "Shizouka Arpt, 22, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 5000
+        },
+        {
+          "cover": "BKN",
+          "base": 9000
+        }
+      ],
+      "fltCat": "VFR"
+    },
+    {
+      "icaoId": "RJFG",
+      "receiptTime": "2026-12-17T07:05:34.307Z",
+      "obsTime": 1797490800,
+      "reportTime": "2026-12-17T07:00:00.000Z",
+      "temp": 15,
+      "dewp": 12,
+      "wdir": 300,
+      "wspd": 23,
+      "visib": "6+",
+      "altim": 1019,
+      "qcField": 0,
+      "metarType": "METAR",
+      "rawOb": "METAR RJFG 170700Z 30023KT 9999 FEW010 SCT015 BKN020 15/12 Q1019",
+      "lat": 30.605,
+      "lon": 130.992,
+      "elev": 234,
+      "name": "Tanegashima Arpt, 46, JP",
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "FEW",
+          "base": 1000
+        },
+        {
+          "cover": "SCT",
+          "base": 1500
+        },
+        {
+          "cover": "BKN",
+          "base": 2000
+        }
+      ],
+      "fltCat": "MVFR"
     }
   ],
   "tafs": [
     {
       "icaoId": "RJAA",
-      "dbPopTime": "2026-12-16T23:28:29.226Z",
-      "bulletinTime": "2026-12-16T23:00:00.000Z",
-      "issueTime": "2026-12-16T23:05:00.000Z",
-      "validTimeFrom": 1797465600,
-      "validTimeTo": 1797573600,
-      "rawTAF": "TAF RJAA 162305Z 1700/1806 32010KT 6000 -SHRA FEW005 BKN012 TEMPO 1700/1706 3000 SHRA BR FEW001 BKN003 TEMPO 1706/1710 3000 BR FEW001 BKN003 TEMPO 1715/1718 4000 BR",
+      "dbPopTime": "2026-12-17T05:27:45.837Z",
+      "bulletinTime": "2026-12-17T05:00:00.000Z",
+      "issueTime": "2026-12-17T05:05:00.000Z",
+      "validTimeFrom": 1797487200,
+      "validTimeTo": 1797595200,
+      "rawTAF": "TAF RJAA 170505Z 1706/1812 32006KT 8000 -RA FEW005 BKN012 TEMPO 1706/1710 4000 -RA BR FEW003 BKN005 TEMPO 1710/1715 4000 BR FEW005 BKN008 TEMPO 1715/1721 2000 BR",
       "mostRecent": 1,
       "remarks": "",
       "lat": 35.765,
@@ -855,21 +815,21 @@
       "name": "Narita Intl",
       "fcsts": [
         {
-          "timeFrom": 1797465600,
-          "timeTo": 1797573600,
+          "timeFrom": 1797487200,
+          "timeTo": 1797595200,
           "timeBec": null,
           "fcstChange": null,
           "probability": null,
           "wdir": 320,
-          "wspd": 10,
+          "wspd": 6,
           "wgst": null,
           "wshearHgt": null,
           "wshearDir": null,
           "wshearSpd": null,
-          "visib": 3.73,
+          "visib": 4.97,
           "altim": null,
           "vertVis": null,
-          "wxString": "-SHRA",
+          "wxString": "-RA",
           "notDecoded": null,
           "clouds": [
             {
@@ -880,38 +840,6 @@
             {
               "cover": "BKN",
               "base": 1200,
-              "type": null
-            }
-          ],
-          "icgTurb": [],
-          "temp": []
-        },
-        {
-          "timeFrom": 1797465600,
-          "timeTo": 1797487200,
-          "timeBec": null,
-          "fcstChange": "TEMPO",
-          "probability": null,
-          "wdir": null,
-          "wspd": null,
-          "wgst": null,
-          "wshearHgt": null,
-          "wshearDir": null,
-          "wshearSpd": null,
-          "visib": 1.86,
-          "altim": null,
-          "vertVis": null,
-          "wxString": "SHRA BR",
-          "notDecoded": null,
-          "clouds": [
-            {
-              "cover": "FEW",
-              "base": 100,
-              "type": null
-            },
-            {
-              "cover": "BKN",
-              "base": 300,
               "type": null
             }
           ],
@@ -930,20 +858,20 @@
           "wshearHgt": null,
           "wshearDir": null,
           "wshearSpd": null,
-          "visib": 1.86,
+          "visib": 2.49,
           "altim": null,
           "vertVis": null,
-          "wxString": "BR",
+          "wxString": "-RA BR",
           "notDecoded": null,
           "clouds": [
             {
               "cover": "FEW",
-              "base": 100,
+              "base": 300,
               "type": null
             },
             {
               "cover": "BKN",
-              "base": 300,
+              "base": 500,
               "type": null
             }
           ],
@@ -951,8 +879,8 @@
           "temp": []
         },
         {
-          "timeFrom": 1797519600,
-          "timeTo": 1797530400,
+          "timeFrom": 1797501600,
+          "timeTo": 1797519600,
           "timeBec": null,
           "fcstChange": "TEMPO",
           "probability": null,
@@ -967,6 +895,38 @@
           "vertVis": null,
           "wxString": "BR",
           "notDecoded": null,
+          "clouds": [
+            {
+              "cover": "FEW",
+              "base": 500,
+              "type": null
+            },
+            {
+              "cover": "BKN",
+              "base": 800,
+              "type": null
+            }
+          ],
+          "icgTurb": [],
+          "temp": []
+        },
+        {
+          "timeFrom": 1797519600,
+          "timeTo": 1797541200,
+          "timeBec": null,
+          "fcstChange": "TEMPO",
+          "probability": null,
+          "wdir": null,
+          "wspd": null,
+          "wgst": null,
+          "wshearHgt": null,
+          "wshearDir": null,
+          "wshearSpd": null,
+          "visib": 1.24,
+          "altim": null,
+          "vertVis": null,
+          "wxString": "BR",
+          "notDecoded": null,
           "clouds": [],
           "icgTurb": [],
           "temp": []
@@ -975,12 +935,12 @@
     },
     {
       "icaoId": "RJFK",
-      "dbPopTime": "2026-12-16T23:28:28.258Z",
-      "bulletinTime": "2026-12-16T23:00:00.000Z",
-      "issueTime": "2026-12-16T23:05:00.000Z",
-      "validTimeFrom": 1797465600,
-      "validTimeTo": 1797573600,
-      "rawTAF": "TAF RJFK 162305Z 1700/1806 31014KT 9999 FEW015 SCT020 BKN030 BECMG 1803/1806 20004KT",
+      "dbPopTime": "2026-12-17T05:27:43.674Z",
+      "bulletinTime": "2026-12-17T05:00:00.000Z",
+      "issueTime": "2026-12-17T05:05:00.000Z",
+      "validTimeFrom": 1797487200,
+      "validTimeTo": 1797595200,
+      "rawTAF": "TAF RJFK 170505Z 1706/1812 31012KT 9999 FEW030 BECMG 1803/1806 21004KT",
       "mostRecent": 1,
       "remarks": "",
       "lat": 31.803,
@@ -990,13 +950,13 @@
       "name": "Kagoshima Arpt",
       "fcsts": [
         {
-          "timeFrom": 1797465600,
+          "timeFrom": 1797487200,
           "timeTo": 1797562800,
           "timeBec": null,
           "fcstChange": null,
           "probability": null,
           "wdir": 310,
-          "wspd": 14,
+          "wspd": 12,
           "wgst": null,
           "wshearHgt": null,
           "wshearDir": null,
@@ -1009,16 +969,6 @@
           "clouds": [
             {
               "cover": "FEW",
-              "base": 1500,
-              "type": null
-            },
-            {
-              "cover": "SCT",
-              "base": 2000,
-              "type": null
-            },
-            {
-              "cover": "BKN",
               "base": 3000,
               "type": null
             }
@@ -1028,11 +978,11 @@
         },
         {
           "timeFrom": 1797562800,
-          "timeTo": 1797573600,
+          "timeTo": 1797595200,
           "timeBec": 1797573600,
           "fcstChange": "BECMG",
           "probability": null,
-          "wdir": 200,
+          "wdir": 210,
           "wspd": 4,
           "wgst": null,
           "wshearHgt": null,
@@ -1046,16 +996,6 @@
           "clouds": [
             {
               "cover": "FEW",
-              "base": 1500,
-              "type": null
-            },
-            {
-              "cover": "SCT",
-              "base": 2000,
-              "type": null
-            },
-            {
-              "cover": "BKN",
               "base": 3000,
               "type": null
             }
@@ -1067,12 +1007,12 @@
     },
     {
       "icaoId": "RJFM",
-      "dbPopTime": "2026-12-16T23:28:52.550Z",
-      "bulletinTime": "2026-12-16T23:00:00.000Z",
-      "issueTime": "2026-12-16T23:05:00.000Z",
-      "validTimeFrom": 1797465600,
-      "validTimeTo": 1797573600,
-      "rawTAF": "TAF RJFM 162305Z 1700/1806 27016KT 9999 FEW020 SCT035 BKN050 TEMPO 1700/1705 28022G32KT BECMG 1800/1803 07004KT",
+      "dbPopTime": "2026-12-17T05:28:20.228Z",
+      "bulletinTime": "2026-12-17T05:00:00.000Z",
+      "issueTime": "2026-12-17T05:05:00.000Z",
+      "validTimeFrom": 1797487200,
+      "validTimeTo": 1797595200,
+      "rawTAF": "TAF RJFM 170505Z 1706/1812 28011KT 9999 FEW030 TEMPO 1706/1707 28020G30KT BECMG 1800/1803 14006KT BECMG 1809/1812 25006KT",
       "mostRecent": 1,
       "remarks": "",
       "lat": 31.877,
@@ -1082,13 +1022,13 @@
       "name": "Miyazaki Arpt",
       "fcsts": [
         {
-          "timeFrom": 1797465600,
+          "timeFrom": 1797487200,
           "timeTo": 1797552000,
           "timeBec": null,
           "fcstChange": null,
           "probability": null,
-          "wdir": 270,
-          "wspd": 16,
+          "wdir": 280,
+          "wspd": 11,
           "wgst": null,
           "wshearHgt": null,
           "wshearDir": null,
@@ -1101,17 +1041,7 @@
           "clouds": [
             {
               "cover": "FEW",
-              "base": 2000,
-              "type": null
-            },
-            {
-              "cover": "SCT",
-              "base": 3500,
-              "type": null
-            },
-            {
-              "cover": "BKN",
-              "base": 5000,
+              "base": 3000,
               "type": null
             }
           ],
@@ -1119,14 +1049,14 @@
           "temp": []
         },
         {
-          "timeFrom": 1797465600,
-          "timeTo": 1797483600,
+          "timeFrom": 1797487200,
+          "timeTo": 1797490800,
           "timeBec": null,
           "fcstChange": "TEMPO",
           "probability": null,
           "wdir": 280,
-          "wspd": 22,
-          "wgst": 32,
+          "wspd": 20,
+          "wgst": 30,
           "wshearHgt": null,
           "wshearDir": null,
           "wshearSpd": null,
@@ -1141,12 +1071,12 @@
         },
         {
           "timeFrom": 1797552000,
-          "timeTo": 1797573600,
+          "timeTo": 1797584400,
           "timeBec": 1797562800,
           "fcstChange": "BECMG",
           "probability": null,
-          "wdir": 70,
-          "wspd": 4,
+          "wdir": 140,
+          "wspd": 6,
           "wgst": null,
           "wshearHgt": null,
           "wshearDir": null,
@@ -1159,17 +1089,34 @@
           "clouds": [
             {
               "cover": "FEW",
-              "base": 2000,
+              "base": 3000,
               "type": null
-            },
+            }
+          ],
+          "icgTurb": [],
+          "temp": []
+        },
+        {
+          "timeFrom": 1797584400,
+          "timeTo": 1797595200,
+          "timeBec": 1797595200,
+          "fcstChange": "BECMG",
+          "probability": null,
+          "wdir": 250,
+          "wspd": 6,
+          "wgst": null,
+          "wshearHgt": null,
+          "wshearDir": null,
+          "wshearSpd": null,
+          "visib": "6+",
+          "altim": null,
+          "vertVis": null,
+          "wxString": null,
+          "notDecoded": null,
+          "clouds": [
             {
-              "cover": "SCT",
-              "base": 3500,
-              "type": null
-            },
-            {
-              "cover": "BKN",
-              "base": 5000,
+              "cover": "FEW",
+              "base": 3000,
               "type": null
             }
           ],
@@ -1180,12 +1127,12 @@
     },
     {
       "icaoId": "RJNS",
-      "dbPopTime": "2026-12-16T23:28:52.471Z",
-      "bulletinTime": "2026-12-16T23:00:00.000Z",
-      "issueTime": "2026-12-16T23:07:00.000Z",
-      "validTimeFrom": 1797465600,
-      "validTimeTo": 1797573600,
-      "rawTAF": "TAF RJNS 162307Z 1700/1806 06006KT 6000 -SHRA FEW005 BKN012 TEMPO 1700/1704 2000 SHRA BR FEW001 BKN005 BECMG 1703/1705 25014KT BECMG 1708/1710 27020G30KT",
+      "dbPopTime": "2026-12-17T06:16:39.017Z",
+      "bulletinTime": "2026-12-17T05:00:00.000Z",
+      "issueTime": "2026-12-17T06:12:00.000Z",
+      "validTimeFrom": 1797487200,
+      "validTimeTo": 1797595200,
+      "rawTAF": "TAF AMD RJNS 170612Z 1706/1812 23008KT 8000 FEW002 BKN012 TEMPO 1706/1709 4000 BR FEW001 BKN002 BECMG 1708/1710 26018KT TEMPO 1721/1809 27022G32KT",
       "mostRecent": 1,
       "remarks": "",
       "lat": 34.796,
@@ -1195,159 +1142,13 @@
       "name": "Shizouka Arpt",
       "fcsts": [
         {
-          "timeFrom": 1797465600,
-          "timeTo": 1797476400,
-          "timeBec": null,
-          "fcstChange": null,
-          "probability": null,
-          "wdir": 60,
-          "wspd": 6,
-          "wgst": null,
-          "wshearHgt": null,
-          "wshearDir": null,
-          "wshearSpd": null,
-          "visib": 3.73,
-          "altim": null,
-          "vertVis": null,
-          "wxString": "-SHRA",
-          "notDecoded": null,
-          "clouds": [
-            {
-              "cover": "FEW",
-              "base": 500,
-              "type": null
-            },
-            {
-              "cover": "BKN",
-              "base": 1200,
-              "type": null
-            }
-          ],
-          "icgTurb": [],
-          "temp": []
-        },
-        {
-          "timeFrom": 1797465600,
-          "timeTo": 1797480000,
-          "timeBec": null,
-          "fcstChange": "TEMPO",
-          "probability": null,
-          "wdir": null,
-          "wspd": null,
-          "wgst": null,
-          "wshearHgt": null,
-          "wshearDir": null,
-          "wshearSpd": null,
-          "visib": 1.24,
-          "altim": null,
-          "vertVis": null,
-          "wxString": "SHRA BR",
-          "notDecoded": null,
-          "clouds": [
-            {
-              "cover": "FEW",
-              "base": 100,
-              "type": null
-            },
-            {
-              "cover": "BKN",
-              "base": 500,
-              "type": null
-            }
-          ],
-          "icgTurb": [],
-          "temp": []
-        },
-        {
-          "timeFrom": 1797476400,
+          "timeFrom": 1797487200,
           "timeTo": 1797494400,
-          "timeBec": 1797483600,
-          "fcstChange": "BECMG",
-          "probability": null,
-          "wdir": 250,
-          "wspd": 14,
-          "wgst": null,
-          "wshearHgt": null,
-          "wshearDir": null,
-          "wshearSpd": null,
-          "visib": 3.73,
-          "altim": null,
-          "vertVis": null,
-          "wxString": "-SHRA",
-          "notDecoded": null,
-          "clouds": [
-            {
-              "cover": "FEW",
-              "base": 500,
-              "type": null
-            },
-            {
-              "cover": "BKN",
-              "base": 1200,
-              "type": null
-            }
-          ],
-          "icgTurb": [],
-          "temp": []
-        },
-        {
-          "timeFrom": 1797494400,
-          "timeTo": 1797573600,
-          "timeBec": 1797501600,
-          "fcstChange": "BECMG",
-          "probability": null,
-          "wdir": 270,
-          "wspd": 20,
-          "wgst": 30,
-          "wshearHgt": null,
-          "wshearDir": null,
-          "wshearSpd": null,
-          "visib": 3.73,
-          "altim": null,
-          "vertVis": null,
-          "wxString": "-SHRA",
-          "notDecoded": null,
-          "clouds": [
-            {
-              "cover": "FEW",
-              "base": 500,
-              "type": null
-            },
-            {
-              "cover": "BKN",
-              "base": 1200,
-              "type": null
-            }
-          ],
-          "icgTurb": [],
-          "temp": []
-        }
-      ]
-    },
-    {
-      "icaoId": "RJTT",
-      "dbPopTime": "2026-12-16T23:28:29.333Z",
-      "bulletinTime": "2026-12-16T23:00:00.000Z",
-      "issueTime": "2026-12-16T23:05:00.000Z",
-      "validTimeFrom": 1797465600,
-      "validTimeTo": 1797573600,
-      "rawTAF": "TAF RJTT 162305Z 1700/1806 34014KT 8000 -SHRA FEW008 BKN012 TEMPO 1700/1706 3000 SHRA BR FEW004 SCT006 BKN008 BECMG 1704/1706 33004KT TEMPO 1706/1709 FEW004 SCT006 BKN008",
-      "mostRecent": 1,
-      "remarks": "",
-      "lat": 35.553,
-      "lon": 139.781,
-      "elev": 5,
-      "prior": 0,
-      "name": "Tokyo/Haneda Intl",
-      "fcsts": [
-        {
-          "timeFrom": 1797465600,
-          "timeTo": 1797480000,
           "timeBec": null,
           "fcstChange": null,
           "probability": null,
-          "wdir": 340,
-          "wspd": 14,
+          "wdir": 230,
+          "wspd": 8,
           "wgst": null,
           "wshearHgt": null,
           "wshearDir": null,
@@ -1355,81 +1156,12 @@
           "visib": 4.97,
           "altim": null,
           "vertVis": null,
-          "wxString": "-SHRA",
+          "wxString": null,
           "notDecoded": null,
           "clouds": [
             {
               "cover": "FEW",
-              "base": 800,
-              "type": null
-            },
-            {
-              "cover": "BKN",
-              "base": 1200,
-              "type": null
-            }
-          ],
-          "icgTurb": [],
-          "temp": []
-        },
-        {
-          "timeFrom": 1797465600,
-          "timeTo": 1797487200,
-          "timeBec": null,
-          "fcstChange": "TEMPO",
-          "probability": null,
-          "wdir": null,
-          "wspd": null,
-          "wgst": null,
-          "wshearHgt": null,
-          "wshearDir": null,
-          "wshearSpd": null,
-          "visib": 1.86,
-          "altim": null,
-          "vertVis": null,
-          "wxString": "SHRA BR",
-          "notDecoded": null,
-          "clouds": [
-            {
-              "cover": "FEW",
-              "base": 400,
-              "type": null
-            },
-            {
-              "cover": "SCT",
-              "base": 600,
-              "type": null
-            },
-            {
-              "cover": "BKN",
-              "base": 800,
-              "type": null
-            }
-          ],
-          "icgTurb": [],
-          "temp": []
-        },
-        {
-          "timeFrom": 1797480000,
-          "timeTo": 1797573600,
-          "timeBec": 1797487200,
-          "fcstChange": "BECMG",
-          "probability": null,
-          "wdir": 330,
-          "wspd": 4,
-          "wgst": null,
-          "wshearHgt": null,
-          "wshearDir": null,
-          "wshearSpd": null,
-          "visib": 4.97,
-          "altim": null,
-          "vertVis": null,
-          "wxString": "-SHRA",
-          "notDecoded": null,
-          "clouds": [
-            {
-              "cover": "FEW",
-              "base": 800,
+              "base": 200,
               "type": null
             },
             {
@@ -1453,7 +1185,39 @@
           "wshearHgt": null,
           "wshearDir": null,
           "wshearSpd": null,
-          "visib": "",
+          "visib": 2.49,
+          "altim": null,
+          "vertVis": null,
+          "wxString": "BR",
+          "notDecoded": null,
+          "clouds": [
+            {
+              "cover": "FEW",
+              "base": 100,
+              "type": null
+            },
+            {
+              "cover": "BKN",
+              "base": 200,
+              "type": null
+            }
+          ],
+          "icgTurb": [],
+          "temp": []
+        },
+        {
+          "timeFrom": 1797494400,
+          "timeTo": 1797595200,
+          "timeBec": 1797501600,
+          "fcstChange": "BECMG",
+          "probability": null,
+          "wdir": 260,
+          "wspd": 18,
+          "wgst": null,
+          "wshearHgt": null,
+          "wshearDir": null,
+          "wshearSpd": null,
+          "visib": 4.97,
           "altim": null,
           "vertVis": null,
           "wxString": null,
@@ -1461,17 +1225,179 @@
           "clouds": [
             {
               "cover": "FEW",
-              "base": 400,
+              "base": 200,
               "type": null
             },
             {
-              "cover": "SCT",
-              "base": 600,
+              "cover": "BKN",
+              "base": 1200,
+              "type": null
+            }
+          ],
+          "icgTurb": [],
+          "temp": []
+        },
+        {
+          "timeFrom": 1797541200,
+          "timeTo": 1797584400,
+          "timeBec": null,
+          "fcstChange": "TEMPO",
+          "probability": null,
+          "wdir": 270,
+          "wspd": 22,
+          "wgst": 32,
+          "wshearHgt": null,
+          "wshearDir": null,
+          "wshearSpd": null,
+          "visib": "",
+          "altim": null,
+          "vertVis": null,
+          "wxString": null,
+          "notDecoded": null,
+          "clouds": [],
+          "icgTurb": [],
+          "temp": []
+        }
+      ]
+    },
+    {
+      "icaoId": "RJTT",
+      "dbPopTime": "2026-12-17T05:27:45.905Z",
+      "bulletinTime": "2026-12-17T05:00:00.000Z",
+      "issueTime": "2026-12-17T05:05:00.000Z",
+      "validTimeFrom": 1797487200,
+      "validTimeTo": 1797595200,
+      "rawTAF": "TAF RJTT 170505Z 1706/1812 32008KT 8000 FEW008 BKN012 TEMPO 1706/1712 4000 -SHRA BR FEW005 BKN008 BECMG 1800/1803 08006KT BECMG 1806/1809 01010KT",
+      "mostRecent": 1,
+      "remarks": "",
+      "lat": 35.553,
+      "lon": 139.781,
+      "elev": 5,
+      "prior": 0,
+      "name": "Tokyo/Haneda Intl",
+      "fcsts": [
+        {
+          "timeFrom": 1797487200,
+          "timeTo": 1797552000,
+          "timeBec": null,
+          "fcstChange": null,
+          "probability": null,
+          "wdir": 320,
+          "wspd": 8,
+          "wgst": null,
+          "wshearHgt": null,
+          "wshearDir": null,
+          "wshearSpd": null,
+          "visib": 4.97,
+          "altim": null,
+          "vertVis": null,
+          "wxString": null,
+          "notDecoded": null,
+          "clouds": [
+            {
+              "cover": "FEW",
+              "base": 800,
+              "type": null
+            },
+            {
+              "cover": "BKN",
+              "base": 1200,
+              "type": null
+            }
+          ],
+          "icgTurb": [],
+          "temp": []
+        },
+        {
+          "timeFrom": 1797487200,
+          "timeTo": 1797508800,
+          "timeBec": null,
+          "fcstChange": "TEMPO",
+          "probability": null,
+          "wdir": null,
+          "wspd": null,
+          "wgst": null,
+          "wshearHgt": null,
+          "wshearDir": null,
+          "wshearSpd": null,
+          "visib": 2.49,
+          "altim": null,
+          "vertVis": null,
+          "wxString": "-SHRA BR",
+          "notDecoded": null,
+          "clouds": [
+            {
+              "cover": "FEW",
+              "base": 500,
               "type": null
             },
             {
               "cover": "BKN",
               "base": 800,
+              "type": null
+            }
+          ],
+          "icgTurb": [],
+          "temp": []
+        },
+        {
+          "timeFrom": 1797552000,
+          "timeTo": 1797573600,
+          "timeBec": 1797562800,
+          "fcstChange": "BECMG",
+          "probability": null,
+          "wdir": 80,
+          "wspd": 6,
+          "wgst": null,
+          "wshearHgt": null,
+          "wshearDir": null,
+          "wshearSpd": null,
+          "visib": 4.97,
+          "altim": null,
+          "vertVis": null,
+          "wxString": null,
+          "notDecoded": null,
+          "clouds": [
+            {
+              "cover": "FEW",
+              "base": 800,
+              "type": null
+            },
+            {
+              "cover": "BKN",
+              "base": 1200,
+              "type": null
+            }
+          ],
+          "icgTurb": [],
+          "temp": []
+        },
+        {
+          "timeFrom": 1797573600,
+          "timeTo": 1797595200,
+          "timeBec": 1797584400,
+          "fcstChange": "BECMG",
+          "probability": null,
+          "wdir": 10,
+          "wspd": 10,
+          "wgst": null,
+          "wshearHgt": null,
+          "wshearDir": null,
+          "wshearSpd": null,
+          "visib": 4.97,
+          "altim": null,
+          "vertVis": null,
+          "wxString": null,
+          "notDecoded": null,
+          "clouds": [
+            {
+              "cover": "FEW",
+              "base": 800,
+              "type": null
+            },
+            {
+              "cover": "BKN",
+              "base": 1200,
               "type": null
             }
           ],
